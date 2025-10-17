@@ -192,7 +192,6 @@
 .second-section {
   width: 1280px;
   height: 646px;
-  background-color: antiquewhite;
 }
 
 .sneak-peek {
@@ -279,3 +278,66 @@
   margin-bottom: 20px;
 }
 
+.pixel-buds-pro-div {
+  width: 183px;
+  height: 254px;
+  border-radius: 20px;
+  background: rgba(248, 249, 250, 1);
+  position: absolute;
+  margin-top: 188px;
+  margin-left: 749px;
+}
+
+.pixel-buds-pro-img {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.nest-doorbells-div {
+  width: 183px;
+  height: 254px;
+  border-radius: 20px;
+  background: rgba(248, 249, 250, 1);
+  position: absolute;
+  margin-top: 188px;
+  margin-left: 956px;
+}
+
+.nest-doorbells-img {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.nest-wifi-pro-div {
+  width: 183px;
+  height: 254px;
+  border-radius: 20px;
+  background: rgba(248, 249, 250, 1);
+  position: absolute;
+  margin-top: 188px;
+  margin-left: 1163px;
+  position: absolute;
+}
+
+.nest-wifi-pro-img {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.just-white-div {
+  background-color: white;
+  width: 1000px;
+  height: 1000px;
+  margin-left: 1280px;
+  z-index: 1;
+  position: absolute;
+}
+
+.second-section-hr {
+  position: absolute;
+  width: 1825px;
+  height: 2px;
+  background: rgba(128, 134, 139, 1);
+  margin-left: 129px;
+  margin-top: 598px;
+}
