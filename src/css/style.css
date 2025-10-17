@@ -33,7 +33,6 @@
 .second-header-div {
   width: 1280px;
   height: 56px;
-  
 }
 
 .google {
@@ -189,3 +188,94 @@
   margin-left: 298px;
   margin-top: 400px;
 }
+
+.second-section {
+  width: 1280px;
+  height: 646px;
+  background-color: antiquewhite;
+}
+
+.sneak-peek {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  position: absolute;
+  margin-top: 79px;
+  width: 624px;
+  height: 19px;
+  margin-left: 328px;
+}
+
+.google-pixel-watch-div {
+  width: 183px;
+  height: 254px;
+  border-radius: 20px;
+  background: rgba(248, 249, 250, 1);
+  position: absolute;
+  margin-top: 188px;
+  margin-left: 129px;
+}
+
+.new-h2 {
+  color: rgba(25, 103, 210, 1);
+  font-family: Roboto;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-top: 23px;
+  margin-left: 29px;
+  position: absolute;
+}
+
+.google-pixel-watch-img {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.google-pixel-watch-h2 {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: left;
+  margin-top: 20px;
+}
+
+.pixel7pro-div {
+  width: 183px;
+  height: 254px;
+  border-radius: 20px;
+  background: rgba(248, 249, 250, 1);
+  position: absolute;
+  margin-top: 188px;
+  margin-left: 335px;
+}
+
+.pixel7-pro-img {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.pixel7-div {
+  width: 183px;
+  height: 254px;
+  border-radius: 20px;
+  background: rgba(248, 249, 250, 1);
+  position: absolute;
+  margin-top: 188px;
+  margin-left: 542px;
+}
+
+.pixel7-img {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
