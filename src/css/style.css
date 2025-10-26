@@ -656,3 +656,95 @@
   margin-left: 1010px;
   margin-top: 25px;
 }
+
+.two-cards-section {
+  width: 1280px;
+  height: 853px;
+}
+
+.keep-moving {
+  width: 604px;
+  height: 733px;
+  border-radius: 28px;
+  background: rgba(243, 242, 241, 1);
+  margin-top: 120px;
+  margin-left: 24px;
+  position: absolute;
+}
+
+.watches-h2 {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+  text-align: center;
+  margin-top: 40px;
+  position: absolute;
+  margin-left: 269px;
+}
+
+.keep-moving-h2 {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  margin-top: 79px;
+  margin-bottom: 0px;
+}
+
+.keep-improving {
+  color: rgba(60, 64, 67, 1);
+  font-family: Roboto;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  text-align: center;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.explore-watches-button {
+  width: 162px;
+  height: 24px;
+  box-sizing: border-box;
+  border: 2px solid rgba(95, 99, 104, 1);
+  border-radius: 4px;
+  margin-top: 0px;
+  margin-top: 25px;
+  margin-left: 221px;
+}
+
+.explore-watches-h2 {
+  color: rgba(32, 33, 36, 1);
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-top: -2px;
+}
+
+.two-watches-img {
+  margin-top: 48px;
+}
+
+.gread-sound-div {
+  width: 604px;
+  height: 733px;
+  border-radius: 28px;
+  background: rgba(231, 235, 238, 1);
+  margin-top: 120px;
+  margin-left: 652px;
+  position: absolute;
+}
+
+.earbuds-img {
+  margin-top: 89px;
+}
